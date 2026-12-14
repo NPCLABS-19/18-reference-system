@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f8f6">
+    <meta name="description" content="18 — a visual reference system for cap, tote, socks and apparel. All 50 supplied references, organised on one continuous apparel canvas.">
+    <title>18 — Apparel</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./references.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#reference-board">Skip to the canvas</a>
+
+    <header class="masthead">
+      <a class="wordmark" href="#apparel" aria-label="18 apparel, return to the design direction">18<span class="wordmark-label">apparel</span></a>
+      <nav class="section-nav" aria-label="Jump to a section on the apparel canvas">
+        <a class="section-tab" href="#cap" data-section="cap">cap</a>
+        <a class="section-tab" href="#tote" data-section="tote">tote</a>
+        <a class="section-tab" href="#socks" data-section="socks">socks</a>
+        <a class="section-tab" href="#apparel" data-section="apparel" aria-current="location">apparel</a>
+      </nav>
+      <span class="header-note">50 images · a visual study</span>
+    </header>
+    <main id="main">
+      <p class="sr-only" id="canvas-instructions">Drag or scroll in any direction to explore the infinite canvas. Use arrow keys to move, plus and minus to zoom, and Home to return to the centre. Select a reference to enlarge it.</p>
+      <section class="canvas-panel" aria-label="Apparel visual direction">
+        <h1 class="sr-only">18 apparel visual direction</h1>
+        <div class="reference-board" id="reference-board" tabindex="0" aria-label="Continuous apparel canvas with cap, tote, socks and apparel sections" aria-describedby="canvas-instructions"></div>
+      </section>
+    </main>
+
+    <footer class="canvas-footer" aria-label="Presentation details">
+      <span id="reference-count">50 references</span>
+      <span id="canvas-hint">drag or scroll in any direction</span>
+      <div class="canvas-tools" id="canvas-tools" aria-label="Canvas zoom">
+        <button type="button" id="zoom-out" aria-label="Zoom out"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10h10"/></svg></button>
+        <button type="button" id="zoom-reset" aria-label="Reset canvas view"><span id="zoom-value">100%</span></button>
+        <button type="button" id="zoom-in" aria-label="Zoom in"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 10h10M10 5v10"/></svg></button>
+      </div>
+    </footer>
+
+    <dialog class="image-viewer" id="image-viewer" aria-label="Reference viewer">
+      <div class="viewer-topline">
+        <span class="viewer-brand">18</span>
+        <span id="viewer-count" aria-live="polite">1 / 50</span>
+        <button class="icon-button viewer-close" id="viewer-close" aria-label="Close reference">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <button class="icon-button viewer-prev" id="viewer-prev" aria-label="Previous reference">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m14 5-7 7 7 7"/></svg>
+      </button>
+      <figure class="viewer-figure">
+        <img id="viewer-image"  alt="">
+        <video id="viewer-video" loop muted playsinline controls preload="metadata" aria-label="Metal charm reference video" hidden></video>
+        <figcaption id="viewer-caption"></figcaption>
+      </figure>
+      <button class="icon-button viewer-next" id="viewer-next" aria-label="Next reference">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m10 5 7 7-7 7"/></svg>
+      </button>
+      <a id="viewer-source" class="viewer-source" href="https://www.pinterest.com/19s1750/18/" target="_blank" rel="noopener noreferrer">view pin ↗</a>
+      <span class="viewer-key-hint" aria-hidden="true">← → to browse · esc to close</span>
+    </dialog>
+
+    <noscript><p class="no-script">Please enable JavaScript to view the reference canvas.</p></noscript>
+  </body>
+</html>
